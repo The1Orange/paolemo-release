@@ -1,6 +1,6 @@
 {
-  "versionCode": 73,
-  "versionName": "0.2.74",
-  "apkUrl": "https://gitee.com/Cheninside/paolemo-release/releases/download/0.2.74/paolemo-0.2.74.apk",
-  "notes": "1. 跑步面板中间那两行文字提示（圈回起点闭合…/正在记录）去掉，控制区只剩按钮\n2. 只显示暂停时，暂停按钮水平居中；两个按钮都在时，继续靠左、结束靠右，一左一右分开\n3. 长按结束的进度不再套一个圆圈，改成沿着橙色按钮自己的圆角方形轮廓走，紧贴按钮外沿\n4. 进度仍从按钮右上角起笔，顺时针转满一圈（1.2 秒）才结束运动\n5. 没转满就松手，深蓝进度立刻收回、不弹提示、不结束"
+  "versionCode": 76,
+  "versionName": "0.2.77",
+  "apkUrl": "https://gitee.com/Cheninside/paolemo-release/releases/download/0.2.77/paolemo-0.2.77.apk",
+  "notes": "1. 太空零食改成每天 0 点重新计数，按当天里程 / 当天卡路里算，再也不是累计值\n2. 删掉第 4 级「小鱼」，阶梯变成 6 级：饼干 → 胡萝卜 → 冰淇淋 → 小车 → 火箭 → 卫星\n3. 每一级攒满 4 个就换下一个图案（原来 5 个）\n4. 规则弹窗同步改写：满 4 的门槛、当天进度、当天共 30 km 跑满"
 }
